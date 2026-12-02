@@ -11,7 +11,7 @@ repos:
       - id: check-symlinks
 
   - repo: https://github.com/osinfra-io/pt-techne-pre-commit-hooks
-    rev: 11f29896c7f6cdb18c6fe8028a44dd724918ba58  # frozen: v0.2.9
+    rev: 203a1341d4eef1ff95f46ab635e758a35da635a0  # frozen: v0.3.1
     hooks:
       - id: tofu-fmt
         verbose: true
